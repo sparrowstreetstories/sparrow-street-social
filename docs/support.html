@@ -7,7 +7,7 @@
 <meta name="description" content="Gifts from grown-ups keep Sparrow Street&#x27;s animated Bible stories and songs free for every family with children aged 3 to 6.">
 <meta name="theme-color" content="#FFF6E9">
 <link rel="icon" href="media/profile.png">
-<link rel="stylesheet" href="site.css?v=20261114b">
+<link rel="stylesheet" href="site.css?v=20261129">
 <!-- seo -->
 <link rel="canonical" href="https://sparrowstreetstories.com/support">
 <meta property="og:type" content="website">
@@ -54,48 +54,110 @@
 </header>
 
 <main>
-  <section class="hero hero--support" aria-labelledby="give-head">
-    <div class="container hero__grid">
-      <div class="hero__text">
+  <section class="gift" aria-labelledby="give-head">
+    <div class="container gift__grid">
+      <figure class="gift__picture sheet-photo">
+        <img src="img/garden.jpg" srcset="img/garden-800.jpg 800w, img/garden.jpg 1600w" sizes="(max-width: 60rem) 100vw, 48vw" width="1600" height="900" alt="Nana Wren waves from her garden while Hana and Ezra stand beside her" fetchpriority="high">
+      </figure>
+      <div class="gift__body">
         <h1 id="give-head">Help make the next episode.</h1>
         <p class="lead">Gifts from grown-ups keep Sparrow Street free for every family.</p>
-        <div class="actions" id="give">
-          <a class="btn btn--primary" href="https://buy.stripe.com/4gMdR90gdcdvaQVg9q3wQ00" data-stripe="once">Give a gift</a>
+
+        <!-- Without scripting: Stripe's own gift page, where the giver chooses the amount -->
+        <div class="actions" data-give-simple id="give">
+          <a class="btn btn--primary" href="https://buy.stripe.com/4gMdR90gdcdvaQVg9q3wQ00">Give a gift</a>
         </div>
-        <p class="give-note">You choose the amount. Checkout is by Stripe.</p>
+
+        <form class="gift__form" data-gift-form novalidate hidden>
+          <fieldset class="picker" data-frequency>
+            <legend>How often</legend>
+            <div class="picker__options">
+              <label class="chip"><input type="radio" name="frequency" value="monthly" checked><span>Every month</span></label>
+              <label class="chip"><input type="radio" name="frequency" value="once"><span>Once</span></label>
+            </div>
+          </fieldset>
+          <fieldset class="picker">
+            <legend>Amount</legend>
+            <div class="picker__options picker__options--amounts">
+              <label class="chip"><input type="radio" name="amount" value="15"><span>£15</span></label>
+              <label class="chip"><input type="radio" name="amount" value="30" checked><span>£30</span></label>
+              <label class="chip"><input type="radio" name="amount" value="50"><span>£50</span></label>
+              <label class="chip"><input type="radio" name="amount" value="100"><span>£100</span></label>
+              <label class="chip"><input type="radio" name="amount" value="other" data-other-toggle><span>Other</span></label>
+            </div>
+            <div class="picker__other" data-other-field hidden>
+              <label for="gift-other">Your amount in pounds</label>
+              <div class="picker__pounds">
+                <span aria-hidden="true">£</span>
+                <input id="gift-other" type="number" inputmode="decimal" min="1" max="10000" step="0.01" placeholder="25" autocomplete="off" aria-describedby="gift-other-error">
+              </div>
+              <p class="picker__error" id="gift-other-error" data-other-error role="alert" hidden>Please choose an amount between £1 and £10,000.</p>
+            </div>
+          </fieldset>
+          <button class="btn btn--primary gift__cta" type="submit" data-gift-cta>Give £30 every month</button>
+        </form>
+        <p class="give-note">Card, Apple Pay or Google Pay. Payments are handled by Stripe, so we never see your card details.</p>
       </div>
-      <figure class="hero__picture sheet-photo">
-        <img src="img/verse-neighbour.jpg" srcset="img/verse-neighbour-800.jpg 800w, img/verse-neighbour.jpg 1600w" sizes="(max-width: 60rem) 100vw, 64vw" width="1600" height="900" alt="Nana Wren, Hana, Ezra and their friend singing in the garden under the memory verse card: You shall love your neighbour as yourself. Matthew 22:39" fetchpriority="high">
-      </figure>
     </div>
   </section>
 
   <section class="churches band-after-hero" aria-labelledby="pays-head">
     <div class="container churches__grid">
-      <h2 id="pays-head">What a gift pays for</h2>
+      <h2 id="pays-head">Where your gift goes</h2>
       <dl class="rows">
         <div><dt>The voices</dt><dd>Every line Ezra, Hana and Nana Wren say.</dd></div>
         <div><dt>The songs</dt><dd>A new memory-verse song for every episode.</dd></div>
         <div><dt>The tools and the website</dt><dd>Animation, captions and keeping this site online.</dd></div>
       </dl>
     </div>
+    <div class="container">
+      <div class="safe" role="note" aria-labelledby="safe-head">
+        <h3 id="safe-head">Stay safe</h3>
+        <p>We will never message you asking for money. Please give only through this page, where payment always opens on Stripe’s secure site. If anything looks wrong, email <a href="mailto:hello@sparrowstreetstories.com">hello@sparrowstreetstories.com</a> before you give.</p>
+        <p>Sparrow Street isn’t a registered charity, so gifts can’t take Gift Aid.</p>
+      </div>
+    </div>
   </section>
 
-  <section class="close" aria-labelledby="small-head">
+  <section class="close" aria-labelledby="partners-head">
     <div class="container close__grid">
       <div>
-        <h2 id="small-head">Good to know</h2>
-        <ul class="facts">
-          <li>Card, Apple Pay and Google Pay, handled securely by Stripe</li>
-          <li>Sparrow Street isn’t a registered charity, so gifts can’t take Gift Aid</li>
-          <li>Churches giving a larger amount can email <a href="mailto:hello@sparrowstreetstories.com">hello@sparrowstreetstories.com</a></li>
-        </ul>
+        <h2 id="partners-head">Churches and businesses</h2>
+        <p class="lead">Want to help fund an episode or a song? Let’s talk about what fits.</p>
+        <div class="actions"><a class="btn" href="mailto:hello@sparrowstreetstories.com?subject=Supporting%20Sparrow%20Street">Start a conversation</a></div>
       </div>
       <figure class="close__picture sheet-photo">
         <img src="img/street.jpg" srcset="img/street-800.jpg 800w, img/street.jpg 1600w" sizes="(max-width: 60rem) 100vw, 40vw" width="1600" height="900" alt="Nana Wren with Ezra, Hana and friends outside the corner shop on Sparrow Street" loading="lazy">
       </figure>
     </div>
   </section>
+
+  <!-- The "Your gift" panel: slides in from the right -->
+  <dialog class="drawer" data-gift-drawer aria-labelledby="drawer-head">
+    <div class="drawer__inner">
+      <header class="drawer__head">
+        <h2 id="drawer-head">Your gift</h2>
+        <button class="drawer__close" type="button" data-drawer-close aria-label="Close">
+          <svg aria-hidden="true" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        </button>
+      </header>
+      <div class="drawer__summary">
+        <p class="drawer__amount" data-summary-amount>£30</p>
+        <p class="drawer__freq" data-summary-freq>every month</p>
+        <button class="btn drawer__change" type="button" data-drawer-close>Change</button>
+      </div>
+      <div class="drawer__body">
+        <h3>Give by card</h3>
+        <p data-path="once" hidden>Stripe’s secure page opens with your amount filled in. Pay by card, Apple Pay or Google Pay.</p>
+        <p data-path="monthly">Stripe’s secure page opens with your amount filled in. Pay by card, Apple Pay or Google Pay, and cancel at any time.</p>
+        <div class="drawer__turnstile" data-turnstile></div>
+        <button class="btn btn--primary drawer__go" type="button" data-checkout>Continue to secure checkout</button>
+        <p class="drawer__error" data-checkout-error role="alert" hidden></p>
+        <div data-path="monthly"><p class="drawer__note" data-portal hidden>Already giving monthly? <a href="support">Change or cancel your gift</a>.</p></div>
+      </div>
+      <footer class="drawer__foot"><p>Gifts are for grown-ups to give. We will never message you asking for money.</p></footer>
+    </div>
+  </dialog>
 </main>
 
 <footer class="footer">
@@ -135,5 +197,6 @@
     document.addEventListener('click', (e) => { if (m.open && !m.contains(e.target)) m.open = false; });
   });
 </script>
+<script src="give.js?v=20261129"></script>
 </body>
 </html>
