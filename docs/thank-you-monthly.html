@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Thank you for your monthly gift | Sparrow Street</title>
+<meta name="description" content="Gifts from grown-ups keep Sparrow Street free for every family: Bible stories and songs for ages 3 to 6.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#FFF6E9">
+<link rel="icon" href="media/profile.png">
+<link rel="stylesheet" href="site.css?v=20261129">
+</head>
+<body>
+
+<header class="nav">
+  <div class="container nav__bar">
+    <a class="wordmark" href="./"><img src="media/profile.png" alt="" width="40" height="40">Sparrow Street</a>
+    <nav aria-label="Main">
+      <ul class="nav__links">
+        <li><a href="episodes">Episodes</a></li>
+        <li><a href="songs">Songs</a></li>
+        <li><a href="churches">For churches</a></li>
+        <li><a href="about">About</a></li>
+        <li><a href="support">Support us</a></li>
+      </ul>
+    </nav>
+    <a class="btn btn--primary btn--nav" href="https://www.youtube.com/@SparrowStreetStories">Watch on YouTube</a>
+    <details class="menu" data-menu>
+      <summary class="menu__btn">Menu</summary>
+      <div class="menu__panel">
+        <ul class="menu__list">
+        <li><a href="episodes">Episodes</a></li>
+        <li><a href="songs">Songs</a></li>
+        <li><a href="churches">For churches</a></li>
+        <li><a href="about">About</a></li>
+        <li><a href="support">Support us</a></li>
+        </ul>
+        <a class="btn btn--primary" href="https://www.youtube.com/@SparrowStreetStories">Watch on YouTube</a>
+      </div>
+    </details>
+  </div>
+</header>
+
+<main>
+  <section class="hero hero--support" aria-labelledby="thanks-head">
+    <div class="container hero__grid">
+      <div class="hero__text">
+        <h1 id="thanks-head">Thank you for giving monthly.</h1>
+        <p class="lead">Your monthly gift is set up. It helps make every new episode.</p>
+        <p class="give-note" data-portal hidden>To update your card or cancel, <a href="support">manage your gift</a> with the email you used at checkout.</p>
+        <p class="give-note" data-no-portal>To change or cancel your gift, email <a href="mailto:hello@sparrowstreetstories.com">hello@sparrowstreetstories.com</a> and we will help.</p>
+        <div class="actions"><a class="btn btn--primary" href="https://www.youtube.com/@SparrowStreetStories">Watch on YouTube</a></div>
+      </div>
+      <figure class="hero__picture sheet-photo">
+        <img src="img/garden.jpg" srcset="img/garden-800.jpg 800w, img/garden.jpg 1600w" sizes="(max-width: 60rem) 100vw, 64vw" width="1600" height="900" alt="Nana Wren waves from her garden while Hana and Ezra stand beside her" fetchpriority="high">
+      </figure>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container footer__grid">
+    <p class="footer__mark"><img src="media/profile.png" alt="" width="56" height="56">Sparrow Street</p>
+    <nav aria-label="Watch and follow">
+      <h2 class="footer__head">Watch and follow</h2>
+      <ul>
+        <li><a href="https://www.youtube.com/@SparrowStreetStories">YouTube</a></li>
+        <li><a href="https://www.instagram.com/sparrowstreetstories/">Instagram</a></li>
+        <li><a href="https://www.facebook.com/sparrowstreetstories/">Facebook</a></li>
+        <li><a href="https://www.pinterest.com/sparrowstreetstories/">Pinterest</a></li>
+      </ul>
+    </nav>
+    <nav aria-label="On this site">
+      <h2 class="footer__head">On this site</h2>
+      <ul>
+        <li><a href="episodes">Episodes</a></li>
+        <li><a href="songs">Songs</a></li>
+        <li><a href="churches">For churches</a></li>
+        <li><a href="about">About</a></li>
+        <li><a href="support">Support us</a></li>
+        <li><a href="privacy">Privacy</a></li>
+      </ul>
+    </nav>
+    <div>
+      <h2 class="footer__head">Say hello</h2>
+      <p><a href="mailto:hello@sparrowstreetstories.com">hello@sparrowstreetstories.com</a></p>
+    </div>
+    <p class="footer__legal">© 2026 Sparrow Street. Scripture quotations are from the World English Bible (British Edition), which is in the public domain.</p>
+  </div>
+</footer>
+
+<script>
+  document.querySelectorAll('[data-menu]').forEach((m) => {
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && m.open) { m.open = false; m.querySelector('summary').focus(); } });
+    document.addEventListener('click', (e) => { if (m.open && !m.contains(e.target)) m.open = false; });
+  });
+</script>
+<script src="give.js?v=20261129"></script>
+</body>
+</html>
