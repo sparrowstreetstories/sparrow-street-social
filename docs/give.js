@@ -1,9 +1,9 @@
 // Sparrow Street giving. Everything here is public: no keys, no secrets.
 const GIVE = {
   paymentLink: 'https://buy.stripe.com/4gMdR90gdcdvaQVg9q3wQ00', // one-off gifts, the giver can change the amount
-  checkout: '',  // https://give.sparrowstreetstories.com/checkout once the service is live; monthly stays hidden until then
-  sitekey: '',   // Cloudflare Turnstile site key (public)
-  portal: '',    // Stripe customer portal login link (public): change or cancel a monthly gift
+  checkout: 'https://sparrow-give.hello-sparrowstreet.workers.dev/checkout', // our checkout service (give-worker)
+  sitekey: '0x4AAAAAAGY3s-4CUcvXeZln', // Cloudflare Turnstile site key (public)
+  portal: 'https://billing.stripe.com/p/login/4gMdR90gdcdvaQVg9q3wQ00',    // Stripe customer portal login link (public): change or cancel a monthly gift
 };
 (() => {
   // Links that depend on the portal (the panel and the monthly thank-you page)
