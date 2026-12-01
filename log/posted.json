@@ -390,5 +390,33 @@
    "link": "https://www.instagram.com/reel/DgX2h1RhzKK/",
    "status": "posted"
   }
+ },
+ "2026-12-01-ep027-release": {
+  "facebook": {
+   "at": "2026-12-01 14:47",
+   "id": "1324262767447942_122112180963547347",
+   "link": "https://www.facebook.com/1324262767447942_122112180963547347",
+   "status": "posted"
+  },
+  "instagram": {
+   "at": "2026-12-01 14:47",
+   "id": "18122167135962726",
+   "link": "https://www.instagram.com/p/DgaOo1tmCFe/",
+   "status": "posted"
+  }
+ },
+ "2026-12-01-ep027-story": {
+  "facebook": {
+   "at": "2026-12-01 14:48",
+   "id": "1011362355365945",
+   "link": "https://www.facebook.com/1011362355365945",
+   "status": "posted"
+  },
+  "instagram": {
+   "at": "2026-12-01 14:48",
+   "id": "17998242240051092",
+   "link": "https://www.instagram.com/stories/sparrowstreetstories/4042608231197457354",
+   "status": "posted"
+  }
  }
 }
