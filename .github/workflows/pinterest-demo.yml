@@ -14,11 +14,19 @@ jobs:
         run: |
           cd robot && python3 -c "
           import pinterest
-          from common import http, bearer, PIN_API
-          print('1. Signed in to Pinterest as:', http('GET', PIN_API + '/user_account', headers=bearer(pinterest._key())).get('username'))
+          from common import http, bearer, PIN_API, media_url
+          SB = 'https://api-sandbox.pinterest.com/v5'
+          key = pinterest._key()
+          print('1. Signed in to Pinterest as:', http('GET', PIN_API + '/user_account', headers=bearer(key)).get('username'))
           print('2. Our boards:', ', '.join(pinterest.boards()))
-          post = {'media': ['2026-12/pins/ep027-verse-pin.jpg'], 'pinterest': {'board': 'Bible Memory Verses for Kids',
-                  'title': 'Christmas Memory Verse for Kids: Luke 1:13', 'description': 'A memory verse for little ones from Sparrow Street Episode 27.',
-                  'link': 'https://youtu.be/X2Gz4a-XogE', 'alt_text': 'Memory verse card: your request has been heard, Luke 1:13'}}
-          pin_id, url = pinterest.pin(post)
-          print('3. Pin created:', pin_id, url)"
+          name = 'Bible Memory Verses for Kids'
+          sb = {b['name']: b['id'] for b in http('GET', SB + '/boards', headers=bearer(key)).get('items', [])}
+          if name not in sb:
+              sb[name] = http('POST', SB + '/boards', json_body={'name': name, 'description': 'Memory verses for little ones from Sparrow Street.'}, headers=bearer(key))['id']
+          body = {'board_id': sb[name], 'title': 'Christmas Memory Verse for Kids: Luke 1:13',
+                  'description': 'A memory verse for little ones from Sparrow Street Episode 27.', 'link': 'https://youtu.be/X2Gz4a-XogE',
+                  'alt_text': 'Memory verse card: your request has been heard, Luke 1:13',
+                  'media_source': {'source_type': 'image_url', 'url': media_url('2026-12/pins/ep027-verse-pin.jpg')}}
+          r = http('POST', SB + '/pins', json_body=body, headers=bearer(key))
+          print('3. Pin created (API sandbox, Trial access):', r['id'], r.get('title'))
+          print('   board:', name, '| link:', r.get('link'))"
