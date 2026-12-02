@@ -48,7 +48,7 @@ def pins():
         rows.append({
             "Title": f"{'Christmas ' if xmas else ''}Memory Verse for Kids: {ref}",
             "Media URL": BASE + f"{ep}-verse-pin.jpg",
-            "Pinterest board": "Memory Verse Songs for Kids",
+            "Pinterest board": "Bible Memory Verses for Kids",
             "Thumbnail": "",
             "Description": f"{verse} {ref} ({src_label}). A {'Christmas ' if xmas else ''}memory verse for little ones, sung in Sparrow Street Episode {n}, \"{title}\". {note} Watch the episode and learn the song free on YouTube.",
             "Link": url(n),
