@@ -24,7 +24,7 @@ import webbrowser
 
 APP_ID = "1637347"
 REDIRECT = "https://sparrowstreetstories.com/pinterest-callback.html"
-SCOPES = "boards:read,pins:read,pins:write,user_accounts:read"
+SCOPES = "boards:read,boards:write,pins:read,pins:write,user_accounts:read"
 REPO = "sparrowstreetstories/sparrow-street-social"
 GH = "/opt/homebrew/bin/gh"
 
