@@ -51,7 +51,7 @@ def pins():
             "Pinterest board": "Bible Memory Verses for Kids",
             "Thumbnail": "",
             "Description": f"{verse} {ref} ({src_label}). A {'Christmas ' if xmas else ''}memory verse for little ones, sung in Sparrow Street Episode {n}, \"{title}\". {note} Watch the episode and learn the song free on YouTube.",
-            "Link": url(n),
+            "Link": f"https://www.youtube.com/watch?v={EP[n][1]}",  # Pinterest skips a 2nd pin with the same link in one upload
             "Publish date": when(songday, 17),
             "Keywords": ", ".join(["memory verse for kids", "Bible verses for preschoolers", "Sunday school", ref]),
         })
