@@ -600,5 +600,29 @@
    "link": "https://www.instagram.com/reel/DgxuoN3BM8H/",
    "status": "posted"
   }
+ },
+ "2026-12-11-ep029-release": {
+  "facebook": {
+   "at": "2026-12-12 01:55",
+   "note": "more than 6 hours late (paused or failing), not posted late",
+   "status": "missed"
+  },
+  "instagram": {
+   "at": "2026-12-12 01:55",
+   "note": "more than 6 hours late (paused or failing), not posted late",
+   "status": "missed"
+  }
+ },
+ "2026-12-11-ep029-story": {
+  "facebook": {
+   "at": "2026-12-12 01:55",
+   "note": "more than 6 hours late (paused or failing), not posted late",
+   "status": "missed"
+  },
+  "instagram": {
+   "at": "2026-12-12 01:55",
+   "note": "more than 6 hours late (paused or failing), not posted late",
+   "status": "missed"
+  }
  }
 }
