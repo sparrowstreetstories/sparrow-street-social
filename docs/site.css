@@ -341,3 +341,15 @@ html:has(.drawer[open]) { overflow: hidden; }
   .picker__options--amounts { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: var(--space-xs); }
   .picker__options--amounts .chip span { width: 100%; min-width: 0; padding: 0 var(--space-2xs); }
 }
+
+/* listen page */
+.listen__grid { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--space-3xl); align-items: center; }
+.listen__stores { list-style: none; margin: var(--space-xl) 0 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 15rem)); gap: var(--space-md); }
+.listen__stores .btn { width: 100%; }
+.listen__other { margin-top: var(--space-lg); color: var(--color-muted); }
+.listen__cover { margin: 0; filter: var(--shadow-paper); }
+.listen__cover img { display: block; width: 100%; height: auto; border-radius: var(--radius-card); }
+@media (max-width: 60rem) {
+  .listen__grid { grid-template-columns: minmax(0, 1fr); gap: var(--space-xl); }
+  .listen__cover { max-width: 32rem; }
+}
