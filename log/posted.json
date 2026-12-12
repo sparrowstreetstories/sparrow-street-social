@@ -624,5 +624,33 @@
    "note": "more than 6 hours late (paused or failing), not posted late",
    "status": "missed"
   }
+ },
+ "2026-12-12-album-christmas": {
+  "facebook": {
+   "at": "2026-12-12 16:18",
+   "id": "1324262767447942_122116082913547347",
+   "link": "https://www.facebook.com/1324262767447942_122116082913547347",
+   "status": "posted"
+  },
+  "instagram": {
+   "at": "2026-12-12 16:18",
+   "id": "18369719767301661",
+   "link": "https://www.instagram.com/p/Dg2tzEhD9IJ/",
+   "status": "posted"
+  }
+ },
+ "2026-12-12-ep028-crook": {
+  "facebook": {
+   "at": "2026-12-12 16:18",
+   "id": "2202140117052805",
+   "link": "https://www.facebook.com/2202140117052805",
+   "status": "posted"
+  },
+  "instagram": {
+   "at": "2026-12-12 16:18",
+   "id": "18113545004576821",
+   "link": "https://www.instagram.com/reel/Dg2tryuhjwC/",
+   "status": "posted"
+  }
  }
 }
