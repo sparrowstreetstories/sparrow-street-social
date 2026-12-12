@@ -353,3 +353,4 @@ html:has(.drawer[open]) { overflow: hidden; }
   .listen__grid { grid-template-columns: minmax(0, 1fr); gap: var(--space-xl); }
   .listen__cover { max-width: 32rem; }
 }
+.steps__after { margin-top: var(--space-2xl); }
