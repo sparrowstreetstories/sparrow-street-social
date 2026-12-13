@@ -652,5 +652,45 @@
    "link": "https://www.instagram.com/reel/Dg2tryuhjwC/",
    "status": "posted"
   }
+ },
+ "2026-12-13-ep002-story": {
+  "facebook": {
+   "at": "2026-12-13 22:15",
+   "note": "more than 6 hours late (paused or failing), not posted late",
+   "status": "missed"
+  },
+  "instagram": {
+   "at": "2026-12-13 22:15",
+   "note": "more than 6 hours late (paused or failing), not posted late",
+   "status": "missed"
+  }
+ },
+ "2026-12-13-ep029-song": {
+  "facebook": {
+   "at": "2026-12-13 22:16",
+   "id": "30706099585645660",
+   "link": "https://www.facebook.com/30706099585645660",
+   "status": "posted"
+  },
+  "instagram": {
+   "at": "2026-12-13 22:16",
+   "id": "17916550407582975",
+   "link": "https://www.instagram.com/reel/Dg57gJeoRxM/",
+   "status": "posted"
+  }
+ },
+ "2026-12-13-ep029-versestory": {
+  "facebook": {
+   "at": "2026-12-13 22:17",
+   "id": "1177672181898156",
+   "link": "https://www.facebook.com/1177672181898156",
+   "status": "posted"
+  },
+  "instagram": {
+   "at": "2026-12-13 22:17",
+   "id": "18094447604702097",
+   "link": "https://www.instagram.com/stories/sparrowstreetstories/4051531533357184528",
+   "status": "posted"
+  }
  }
 }
