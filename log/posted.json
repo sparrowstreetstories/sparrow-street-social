@@ -728,5 +728,19 @@
    "note": "more than 6 hours late (paused or failing), not posted late",
    "status": "missed"
   }
+ },
+ "2026-12-16-ep003-release-late": {
+  "facebook": {
+   "at": "2026-12-16 12:34",
+   "id": "1324262767447942_122117134461547347",
+   "link": "https://www.facebook.com/1324262767447942_122117134461547347",
+   "status": "posted"
+  },
+  "instagram": {
+   "at": "2026-12-16 12:34",
+   "id": "18132877681852920",
+   "link": "https://www.instagram.com/p/DhAnSdOmiz9/",
+   "status": "posted"
+  }
  }
 }
