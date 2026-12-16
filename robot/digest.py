@@ -39,7 +39,11 @@ def engagement(plat, rec):
                 out["insights"] = "no permission"
         elif plat == "facebook":
             from meta import page_token
-            r = http("GET", f"{GRAPH}/{pid}", params={"fields": "reactions.summary(total_count).limit(0),comments.summary(total_count).limit(0),shares"}, headers=bearer(page_token()))
+            try:
+                r = http("GET", f"{GRAPH}/{pid}", params={"fields": "reactions.summary(total_count).limit(0),comments.summary(total_count).limit(0),shares"}, headers=bearer(page_token()))
+            except ApiError:  # videos and Reels have no "shares" field
+                r = http("GET", f"{GRAPH}/{pid}", params={"fields": "likes.summary(total_count).limit(0),comments.summary(total_count).limit(0)"}, headers=bearer(page_token()))
+                r["reactions"] = r.get("likes")
             out = {"likes": (r.get("reactions") or {}).get("summary", {}).get("total_count"), "comments": (r.get("comments") or {}).get("summary", {}).get("total_count"),
                    "shares": (r.get("shares") or {}).get("count", 0)}
     except ApiError as e:
