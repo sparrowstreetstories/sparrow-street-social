@@ -1,9 +1,15 @@
 name: Weekly report
 # Mondays 08:00 UK: opens a "Weekly report" issue (GitHub emails it to hello.sparrowstreet@gmail.com).
+# It reads (never posts) how each recent post did, using the robot's Meta key.
 on:
   schedule:
     - cron: "0 8 * * 1"
   workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Test: print the report only, open no issue"
+        type: boolean
+        default: true
 permissions:
   contents: read
   issues: write
@@ -15,4 +21,7 @@ jobs:
       - name: Write the report
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python3 robot/digest.py
+          META_TOKEN: ${{ secrets.META_TOKEN }}
+          PAGE_ID: ${{ vars.PAGE_ID }}
+          IG_USER_ID: ${{ vars.IG_USER_ID }}
+        run: python3 robot/digest.py ${{ (github.event_name == 'workflow_dispatch' && inputs.dry_run) && '--dry-run' || '' }}
