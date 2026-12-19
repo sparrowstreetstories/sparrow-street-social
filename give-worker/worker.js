@@ -77,7 +77,7 @@ function session(pence, monthly) {
     'line_items[0][price_data][product_data][description]': 'A voluntary gift towards the next Bible stories and songs. Cancel at any time.',
     'subscription_data[description]': `Monthly gift of £${pounds} to Sparrow Street`,
     'subscription_data[metadata][source]': 'website support page',
-    'custom_text[submit][message]': 'This is a voluntary monthly gift to Sparrow Street, which is not a registered charity. It is not a purchase, and you can cancel at any time.',
+    'custom_text[submit][message]': 'This is a voluntary monthly gift to Sparrow Street. It is not a purchase, and you can cancel at any time.',
     success_url: `${SITE}/thank-you-monthly`,
   } : {
     ...common,
@@ -86,7 +86,7 @@ function session(pence, monthly) {
     'line_items[0][price_data][product_data][description]': 'A one-off voluntary gift towards the next Bible stories and songs.',
     'payment_intent_data[description]': `One-off gift of £${pounds} to Sparrow Street`,
     'payment_intent_data[metadata][source]': 'website support page',
-    'custom_text[submit][message]': 'This is a one-off voluntary gift to Sparrow Street, which is not a registered charity. It is not a purchase.',
+    'custom_text[submit][message]': 'This is a one-off voluntary gift to Sparrow Street. It is not a purchase.',
     success_url: `${SITE}/thank-you`,
   };
 }
